@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="100%" height="100%">
+  <defs>
+    <!-- Stylized tooth: crown facing outwards (up), roots facing inwards (down) -->
+    <!-- Center of rotation will be at (256, 225) -->
+    <!-- The tooth is positioned relative to (0, 0) and translated/rotated -->
+    <g id="tooth">
+      <!-- Outer crown shape with cusps, side curves, and roots at the bottom -->
+      <path d="M 0 -150 
+               C -6 -156, -14 -156, -19 -149 
+               C -23 -142, -22 -131, -18 -121 
+               C -14 -111, -10 -103, -10 -97 
+               C -10 -93, -5 -96, 0 -99 
+               C 5 -96, 10 -93, 10 -97 
+               C 10 -103, 14 -111, 18 -121 
+               C 22 -131, 23 -142, 19 -149 
+               C 14 -156, 6 -156, 0 -150 Z" 
+            fill="none" 
+            stroke="#FFFFFF" 
+            stroke-width="3" 
+            stroke-linejoin="round" />
+      <!-- Central white circle (dot) inside the tooth -->
+      <circle cx="0" cy="-124" r="8.5" fill="#FFFFFF" />
+    </g>
+  </defs>
+
+  <!-- Background (solid light blue / cyan) -->
+  <rect width="512" height="512" fill="#23BEE6" />
+
+  <!-- Main group offset to center the circular badge -->
+  <g transform="translate(256, 225)">
+    <!-- Outer circle line wrapping the teeth tips -->
+    <circle cx="0" cy="0" r="154" fill="none" stroke="#FFFFFF" stroke-width="3" />
+
+    <!-- Double inner circle -->
+    <circle cx="0" cy="0" r="88" fill="none" stroke="#FFFFFF" stroke-width="2.5" />
+    <circle cx="0" cy="0" r="80" fill="none" stroke="#FFFFFF" stroke-width="2.5" />
+
+    <!-- 16 stylized teeth rotated in a circle -->
+    <g transform="rotate(0)"><use href="#tooth"/></g>
+    <g transform="rotate(22.5)"><use href="#tooth"/></g>
+    <g transform="rotate(45)"><use href="#tooth"/></g>
+    <g transform="rotate(67.5)"><use href="#tooth"/></g>
+    <g transform="rotate(90)"><use href="#tooth"/></g>
+    <g transform="rotate(112.5)"><use href="#tooth"/></g>
+    <g transform="rotate(135)"><use href="#tooth"/></g>
+    <g transform="rotate(157.5)"><use href="#tooth"/></g>
+    <g transform="rotate(180)"><use href="#tooth"/></g>
+    <g transform="rotate(202.5)"><use href="#tooth"/></g>
+    <g transform="rotate(225)"><use href="#tooth"/></g>
+    <g transform="rotate(247.5)"><use href="#tooth"/></g>
+    <g transform="rotate(270)"><use href="#tooth"/></g>
+    <g transform="rotate(292.5)"><use href="#tooth"/></g>
+    <g transform="rotate(315)"><use href="#tooth"/></g>
+    <g transform="rotate(337.5)"><use href="#tooth"/></g>
+
+    <!-- Central Text "Bella" in elegant serif font -->
+    <text x="0" y="16" 
+          text-anchor="middle" 
+          font-family="Georgia, 'Times New Roman', serif" 
+          font-size="52" 
+          font-weight="normal" 
+          fill="#FFFFFF">Bella</text>
+  </g>
+
+  <!-- Text "СТОМАТОЛОГИЯ" at the bottom -->
+  <text x="256" y="445" 
+        text-anchor="middle" 
+        font-family="'Manrope', -apple-system, BlinkMacSystemFont, sans-serif" 
+        font-size="23" 
+        font-weight="800" 
+        letter-spacing="5" 
+        fill="#FFFFFF">СТОМАТОЛОГИЯ</text>
+</svg>
